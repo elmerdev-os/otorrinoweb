@@ -1,0 +1,1517 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dra. María Elena Rodríguez - Otorrinolaringóloga | Arequipa</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-color: #2c5282;
+            --secondary-color: #4a90a4;
+            --accent-color: #81c784;
+            --light-blue: #e3f2fd;
+            --white: #ffffff;
+            --dark-text: #2d3748;
+            --light-text: #718096;
+            --gradient: linear-gradient(135deg, #2c5282 0%, #4a90a4 100%);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--dark-text);
+            overflow-x: hidden;
+        }
+
+        /* Header Styles */
+        .navbar {
+            background: rgba(44, 82, 130, 0.95) !important;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+        }
+
+        .navbar.scrolled {
+            background: rgba(44, 82, 130, 0.98) !important;
+            box-shadow: 0 4px 30px rgba(0,0,0,0.2);
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: white !important;
+        }
+
+        .navbar-nav .nav-link {
+            color: white !important;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            position: relative;
+            margin: 0 10px;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: var(--accent-color) !important;
+            transform: translateY(-2px);
+        }
+
+        .dropdown-menu {
+            background: white;
+            border: none;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+            border-radius: 10px;
+            padding: 15px 0;
+        }
+
+        .dropdown-item {
+            color: var(--dark-text);
+            padding: 10px 25px;
+            transition: all 0.3s ease;
+        }
+
+        .dropdown-item:hover {
+            background: var(--light-blue);
+            color: var(--primary-color);
+            transform: translateX(5px);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: var(--gradient);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 20"><defs><radialGradient id="a" cx="50" cy="50" r="50"><stop offset="0" stop-color="white" stop-opacity="0.1"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient></defs><rect fill="url(%23a)" width="100" height="20"/></svg>');
+            opacity: 0.1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: white;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 30px;
+        }
+
+        .btn-cta {
+            background: var(--accent-color);
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px rgba(129, 199, 132, 0.4);
+        }
+
+        .btn-cta:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(129, 199, 132, 0.6);
+            background: #66bb6a;
+            color: white;
+        }
+
+        .hero-image {
+            position: relative;
+        }
+
+        .hero-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .hero-image:hover img {
+            transform: scale(1.05);
+        }
+
+        /* Floating Elements */
+        .floating-element {
+            position: absolute;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .floating-1 {
+            top: 20%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+
+        .floating-2 {
+            top: 60%;
+            right: 15%;
+            animation-delay: 2s;
+        }
+
+        .floating-3 {
+            bottom: 20%;
+            left: 20%;
+            animation-delay: 4s;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        /* Section Styles */
+        .section {
+            padding: 100px 0;
+            position: relative;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .section-title h2 {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--accent-color);
+            border-radius: 2px;
+        }
+
+        .section-title p {
+            font-size: 1.2rem;
+            color: var(--light-text);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Cards */
+        .service-card, .procedure-card, .pathology-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(44, 82, 130, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--gradient);
+        }
+
+        .service-card:hover, .procedure-card:hover, .pathology-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 25px;
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover .service-icon {
+            color: var(--accent-color);
+            transform: scale(1.1);
+        }
+
+        /* About Section */
+        .about-section {
+            background: linear-gradient(135deg, #f8fafc 0%, #e3f2fd 100%);
+        }
+
+        .about-image {
+            position: relative;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+        }
+
+        .experience-badge {
+            position: absolute;
+            top: -30px;
+            right: -30px;
+            background: var(--accent-color);
+            color: white;
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            box-shadow: 0 10px 30px rgba(129, 199, 132, 0.4);
+        }
+
+        .experience-badge .number {
+            font-size: 2rem;
+        }
+
+        .experience-badge .text {
+            font-size: 0.8rem;
+            text-align: center;
+            line-height: 1.2;
+        }
+
+        /* Stats Section */
+        .stats-section {
+            background: var(--gradient);
+            color: white;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 30px;
+        }
+
+        .stat-number {
+            font-size: 3.5rem;
+            font-weight: 800;
+            display: block;
+            margin-bottom: 10px;
+            color: var(--accent-color);
+        }
+
+        .stat-label {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: linear-gradient(135deg, #f8fafc 0%, #e3f2fd 100%);
+        }
+
+        .contact-info {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+
+        .contact-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--light-blue);
+            color: var(--primary-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 20px;
+            font-size: 1.5rem;
+        }
+
+        .contact-form {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+        }
+
+        .form-control {
+            border: 2px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 15px 20px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-control:focus {
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(44, 82, 130, 0.1);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--dark-text);
+            color: white;
+            padding: 60px 0 30px;
+        }
+
+        .footer h5 {
+            color: var(--accent-color);
+            margin-bottom: 25px;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: #cbd5e0;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent-color);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            width: 50px;
+            height: 50px;
+            background: var(--primary-color);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: var(--accent-color);
+            transform: translateY(-3px);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .floating-element {
+                display: none;
+            }
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary-color);
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--secondary-color);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#inicio">
+                <i class="fas fa-stethoscope me-2"></i>
+                Dra. María Elena Rodríguez
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="procedimientosDropdown" role="button" data-bs-toggle="dropdown">
+                            Procedimientos
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#procedimientos"><i class="fas fa-microscope me-2"></i>Audiometría</a></li>
+                            <li><a class="dropdown-item" href="#procedimientos"><i class="fas fa-eye-dropper me-2"></i>Timpanometría</a></li>
+                            <li><a class="dropdown-item" href="#procedimientos"><i class="fas fa-search me-2"></i>Endoscopía Nasal</a></li>
+                            <li><a class="dropdown-item" href="#procedimientos"><i class="fas fa-stethoscope me-2"></i>Laringoscopía</a></li>
+                            <li><a class="dropdown-item" href="#procedimientos"><i class="fas fa-user-md me-2"></i>Consulta Especializada</a></li>
+                            <li><a class="dropdown-item" href="#procedimientos"><i class="fas fa-spray-can me-2"></i>Nebulizaciones</a></li>
+                            <li><a class="dropdown-item" href="#procedimientos"><i class="fas fa-cut me-2"></i>Extracción de Cerumen</a></li>
+                            <li><a class="dropdown-item" href="#procedimientos"><i class="fas fa-plus-circle me-2"></i>Cauterización Nasal</a></li>
+                            <li><a class="dropdown-item" href="#procedimientos"><i class="fas fa-heartbeat me-2"></i>Rehabilitación Vestibular</a></li>
+                            <li><a class="dropdown-item" href="#procedimientos"><i class="fas fa-hand-paper me-2"></i>Pruebas de Alergia</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="patologiasDropdown" role="button" data-bs-toggle="dropdown">
+                            Patologías
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#patologias"><i class="fas fa-head-side-cough me-2"></i>Sinusitis</a></li>
+                            <li><a class="dropdown-item" href="#patologias"><i class="fas fa-deaf me-2"></i>Hipoacusia</a></li>
+                            <li><a class="dropdown-item" href="#patologias"><i class="fas fa-dizzy me-2"></i>Vértigo</a></li>
+                            <li><a class="dropdown-item" href="#patologias"><i class="fas fa-allergies me-2"></i>Rinitis Alérgica</a></li>
+                            <li><a class="dropdown-item" href="#patologias"><i class="fas fa-exclamation-triangle me-2"></i>Otitis</a></li>
+                            <li><a class="dropdown-item" href="#patologias"><i class="fas fa-comment me-2"></i>Ronquidos y Apnea</a></li>
+                            <li><a class="dropdown-item" href="#patologias"><i class="fas fa-throat me-2"></i>Amigdalitis</a></li>
+                            <li><a class="dropdown-item" href="#patologias"><i class="fas fa-virus me-2"></i>Pólipos Nasales</a></li>
+                            <li><a class="dropdown-item" href="#patologias"><i class="fas fa="band-aid me-2"></i>Desviación Septal</a></li>
+                            <li><a class="dropdown-item" href="#patologias"><i class="fas fa-times-circle me-2"></i>Acúfenos</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="cirugiasDropdown" role="button" data-bs-toggle="dropdown">
+                            Cirugías
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#cirugias"><i class="fas fa-cut me-2"></i>Septoplastía</a></li>
+                            <li><a class="dropdown-item" href="#cirugias"><i class="fas fa-user-md me-2"></i>Rinoplastía</a></li>
+                            <li><a class="dropdown-item" href="#cirugias"><i class="fas fa-procedures me-2"></i>Amigdalectomía</a></li>
+                            <li><a class="dropdown-item" href="#cirugias"><i class="fas fa-microscope me-2"></i>Microcirugía de Oído</a></li>
+                            <li><a class="dropdown-item" href="#cirugias"><i class="fas fa-search me-2"></i>Endoscopía Funcional</a></li>
+                            <li><a class="dropdown-item" href="#cirugias"><i class="fas fa-lungs me-2"></i>Adenoidectomía</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">Otorrinolaringóloga</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="floating-element floating-1">
+            <i class="fas fa-stethoscope text-white" style="font-size: 2rem; opacity: 0.3;"></i>
+        </div>
+        <div class="floating-element floating-2">
+            <i class="fas fa-heartbeat text-white" style="font-size: 2rem; opacity: 0.3;"></i>
+        </div>
+        <div class="floating-element floating-3">
+            <i class="fas fa-user-md text-white" style="font-size: 2rem; opacity: 0.3;"></i>
+        </div>
+        
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="hero-content" data-aos="fade-right" data-aos-duration="1000">
+                        <h1>Especialista en Otorrinolaringología</h1>
+                        <p class="lead">Cuidado integral de oído, nariz y garganta con más de 15 años de experiencia en Arequipa. Diagnóstico preciso y tratamientos de última generación.</p>
+                        <a href="#contacto" class="btn btn-cta btn-lg">
+                            <i class="fas fa-calendar-alt me-2"></i>
+                            Reservar Cita
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='600' viewBox='0 0 500 600'%3E%3Crect width='500' height='600' fill='%23f8fafc'/%3E%3Cg transform='translate(50,50)'%3E%3Crect width='400' height='500' fill='%23ffffff' rx='20'/%3E%3Cg transform='translate(50,50)'%3E%3Ccircle cx='150' cy='80' r='60' fill='%23e3f2fd'/%3E%3Crect x='90' y='140' width='120' height='15' fill='%232c5282' rx='7'/%3E%3Crect x='70' y='170' width='160' height='10' fill='%234a90a4' rx='5'/%3E%3Crect x='100' y='190' width='100' height='8' fill='%2381c784' rx='4'/%3E%3Cg transform='translate(0,240)'%3E%3Crect x='20' y='0' width='260' height='40' fill='%23e3f2fd' rx='8'/%3E%3Ctext x='30' y='25' font-family='Arial' font-size='14' fill='%232c5282'%3EDra. María Elena Rodríguez%3C/text%3E%3Crect x='20' y='50' width='200' height='30' fill='%23f8fafc' rx='6'/%3E%3Ctext x='30' y='70' font-family='Arial' font-size='12' fill='%234a90a4'%3EOtorrinolaringóloga%3C/text%3E%3C/g%3E%3Cg transform='translate(50,350)'%3E%3Ccircle cx='15' cy='15' r='8' fill='%2381c784'/%3E%3Ctext x='35' y='20' font-family='Arial' font-size='11' fill='%232d3748'%3E15+ años experiencia%3C/text%3E%3Ccircle cx='15' cy='35' r='8' fill='%2381c784'/%3E%3Ctext x='35' y='40' font-family='Arial' font-size='11' fill='%232d3748'%3EConsultas especializadas%3C/text%3E%3Ccircle cx='15' cy='55' r='8' fill='%2381c784'/%3E%3Ctext x='35' y='60' font-family='Arial' font-size='11' fill='%232d3748'%3ECirugías modernas%3C/text%3E%3C/g%3E%3C/g%3E%3C/g%3E%3C/svg%3E" alt="Dra. María Elena Rodríguez - Otorrinolaringóloga">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 col-sm-6">
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="0">
+                        <span class="stat-number counter" data-count="15">0</span>
+                        <span class="stat-label">Años de Experiencia</span>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                        <span class="stat-number counter" data-count="3500">0</span>
+                        <span class="stat-label">Pacientes Atendidos</span>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="400">
+                        <span class="stat-number counter" data-count="800">0</span>
+                        <span class="stat-label">Cirugías Realizadas</span>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="600">
+                        <span class="stat-number counter" data-count="98">0</span>
+                        <span class="stat-label">% Satisfacción</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Procedimientos Section -->
+    <section id="procedimientos" class="section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Procedimientos Especializados</h2>
+                <p>Ofrecemos una amplia gama de procedimientos diagnósticos y terapéuticos con tecnología de vanguardia</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="procedure-card" data-aos="fade-up" data-aos-delay="600">
+                        <i class="fas fa-heartbeat service-icon"></i>
+                        <h4>Rehabilitación Vestibular</h4>
+                        <p>Terapia especializada para trastornos del equilibrio y vértigo con técnicas avanzadas de reeducación vestibular.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Patologías Section -->
+    <section id="patologias" class="section about-section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Patologías que Tratamos</h2>
+                <p>Diagnóstico y tratamiento especializado para todas las afecciones del oído, nariz y garganta</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="pathology-card" data-aos="fade-up" data-aos-delay="100">
+                        <i class="fas fa-head-side-cough service-icon"></i>
+                        <h4>Sinusitis</h4>
+                        <p>Tratamiento integral de sinusitis aguda y crónica con terapias médicas y quirúrgicas mínimamente invasivas.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="pathology-card" data-aos="fade-up" data-aos-delay="200">
+                        <i class="fas fa-deaf service-icon"></i>
+                        <h4>Hipoacusia</h4>
+                        <p>Diagnóstico preciso y rehabilitación auditiva con adaptación de audífonos y opciones de implante coclear.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="pathology-card" data-aos="fade-up" data-aos-delay="300">
+                        <i class="fas fa-dizzy service-icon"></i>
+                        <h4>Vértigo</h4>
+                        <p>Evaluación completa y tratamiento de trastornos vestibulares con maniobras especializadas y medicación.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="pathology-card" data-aos="fade-up" data-aos-delay="400">
+                        <i class="fas fa-allergies service-icon"></i>
+                        <h4>Rinitis Alérgica</h4>
+                        <p>Manejo integral de alergias nasales con pruebas específicas, inmunoterapia y tratamiento personalizado.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="pathology-card" data-aos="fade-up" data-aos-delay="500">
+                        <i class="fas fa-exclamation-triangle service-icon"></i>
+                        <h4>Otitis</h4>
+                        <p>Tratamiento especializado de otitis media y externa con seguimiento personalizado para prevenir complicaciones.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="pathology-card" data-aos="fade-up" data-aos-delay="600">
+                        <i class="fas fa-comment service-icon"></i>
+                        <h4>Ronquidos y Apnea</h4>
+                        <p>Evaluación integral del sueño y tratamiento de trastornos respiratorios nocturnos con dispositivos modernos.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="pathology-card" data-aos="fade-up" data-aos-delay="700">
+                        <i class="fas fa-throat service-icon"></i>
+                        <h4>Amigdalitis</h4>
+                        <p>Tratamiento médico y quirúrgico de amigdalitis recurrente con técnicas mínimamente invasivas.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="pathology-card" data-aos="fade-up" data-aos-delay="800">
+                        <i class="fas fa-virus service-icon"></i>
+                        <h4>Pólipos Nasales</h4>
+                        <p>Extirpación endoscópica de pólipos nasales con preservación de estructuras anatómicas normales.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="pathology-card" data-aos="fade-up" data-aos-delay="900">
+                        <i class="fas fa-times-circle service-icon"></i>
+                        <h4>Acúfenos (Tinnitus)</h4>
+                        <p>Evaluación especializada y terapia de habituación para reducir la percepción de ruidos en el oído.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cirugías Section -->
+    <section id="cirugias" class="section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Cirugías Especializadas</h2>
+                <p>Procedimientos quirúrgicos de alta complejidad con tecnología mínimamente invasiva y recuperación rápida</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="row align-items-center">
+                            <div class="col-md-3 text-center">
+                                <i class="fas fa-cut service-icon"></i>
+                            </div>
+                            <div class="col-md-9">
+                                <h4>Septoplastía</h4>
+                                <p>Corrección quirúrgica de la desviación del tabique nasal para mejorar la respiración. Técnica endoscópica con mínima invasión y recuperación rápida.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="row align-items-center">
+                            <div class="col-md-3 text-center">
+                                <i class="fas fa-user-md service-icon"></i>
+                            </div>
+                            <div class="col-md-9">
+                                <h4>Rinoplastía Funcional</h4>
+                                <p>Cirugía reconstructiva nasal que combina mejora estética con recuperación funcional respiratoria. Técnicas preservadoras de estructuras.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="row align-items-center">
+                            <div class="col-md-3 text-center">
+                                <i class="fas fa-procedures service-icon"></i>
+                            </div>
+                            <div class="col-md-9">
+                                <h4>Amigdalectomía</h4>
+                                <p>Extirpación de amígdalas con técnicas modernas de bisturí ultrasónico que reducen el dolor postoperatorio y aceleran la recuperación.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="row align-items-center">
+                            <div class="col-md-3 text-center">
+                                <i class="fas fa-microscope service-icon"></i>
+                            </div>
+                            <div class="col-md-9">
+                                <h4>Microcirugía de Oído</h4>
+                                <p>Timpanoplastía y mastoidectomía con microscopio de alta definición para reconstrucción del aparato auditivo y eliminación de infecciones.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+                        <div class="row align-items-center">
+                            <div class="col-md-3 text-center">
+                                <i class="fas fa-search service-icon"></i>
+                            </div>
+                            <div class="col-md-9">
+                                <h4>Endoscopía Funcional</h4>
+                                <p>Cirugía endoscópica funcional de senos paranasales (FESS) para tratamiento de sinusitis crónica y pólipos nasales.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="600">
+                        <div class="row align-items-center">
+                            <div class="col-md-3 text-center">
+                                <i class="fas fa-lungs service-icon"></i>
+                            </div>
+                            <div class="col-md-9">
+                                <h4>Adenoidectomía</h4>
+                                <p>Extirpación de vegetaciones adenoideas en niños y adultos mediante técnicas endoscópicas que preservan estructuras importantes.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="about-image" data-aos="fade-right" data-aos-duration="1000">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='500' height='600' viewBox='0 0 500 600'%3E%3Crect width='500' height='600' fill='%23f8fafc'/%3E%3Cg transform='translate(50,50)'%3E%3Crect width='400' height='500' fill='%23ffffff' rx='20'/%3E%3Cg transform='translate(80,80)'%3E%3Ccircle cx='120' cy='120' r='100' fill='%23e3f2fd'/%3E%3Ccircle cx='120' cy='100' r='60' fill='%23ffffff'/%3E%3Cpath d='M80,100 Q120,60 160,100 Q120,140 80,100' fill='%232c5282'/%3E%3Ccircle cx='100' cy='90' r='8' fill='%234a90a4'/%3E%3Ccircle cx='140' cy='90' r='8' fill='%234a90a4'/%3E%3Cpath d='M105,110 Q120,125 135,110' stroke='%232c5282' stroke-width='3' fill='none'/%3E%3Crect x='90' y='220' width='140' height='20' fill='%232c5282' rx='10'/%3E%3Ctext x='160' y='235' font-family='Arial' font-size='12' fill='white' text-anchor='middle'%3EDra. María Elena%3C/text%3E%3Crect x='70' y='250' width='180' height='15' fill='%234a90a4' rx='7'/%3E%3Ctext x='160' y='262' font-family='Arial' font-size='10' fill='white' text-anchor='middle'%3EOtorrinolaringóloga%3C/text%3E%3C/g%3E%3Cg transform='translate(50,350)'%3E%3Crect x='0' y='0' width='300' height='100' fill='%23e3f2fd' rx='10'/%3E%3Ctext x='20' y='25' font-family='Arial' font-size='12' fill='%232c5282'%3E• Especialista certificada%3C/text%3E%3Ctext x='20' y='45' font-family='Arial' font-size='12' fill='%232c5282'%3E• 15+ años de experiencia%3C/text%3E%3Ctext x='20' y='65' font-family='Arial' font-size='12' fill='%232c5282'%3E• Equipos de última generación%3C/text%3E%3Ctext x='20' y='85' font-family='Arial' font-size='12' fill='%232c5282'%3E• Atención personalizada%3C/text%3E%3C/g%3E%3C/g%3E%3C/svg%3E" alt="Dra. María Elena Rodríguez">
+                        <div class="experience-badge">
+                            <span class="number">15+</span>
+                            <span class="text">Años de Experiencia</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="about-content" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                        <h2 class="mb-4">Dra. María Elena Rodríguez</h2>
+                        <h5 class="text-primary mb-4">Especialista en Otorrinolaringología</h5>
+                        
+                        <p class="lead mb-4">Médica especialista con más de 15 años de experiencia dedicados al diagnóstico y tratamiento integral de patologías del oído, nariz y garganta.</p>
+                        
+                        <div class="mb-4">
+                            <h5 class="mb-3">Formación Académica:</h5>
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><i class="fas fa-graduation-cap text-primary me-2"></i>Médico Cirujano - Universidad Nacional de San Agustín</li>
+                                <li class="mb-2"><i class="fas fa-user-md text-primary me-2"></i>Especialidad en Otorrinolaringología - Hospital Nacional Dos de Mayo</li>
+                                <li class="mb-2"><i class="fas fa-certificate text-primary me-2"></i>Fellowship en Cirugía Endoscópica Nasal - Instituto Nacional de Salud</li>
+                                <li class="mb-2"><i class="fas fa-award text-primary me-2"></i>Certificación en Microcirugía de Oído - Hospital Rebagliati</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="mb-3">Especialidades:</h5>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <ul class="list-unstyled">
+                                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Cirugía Endoscópica</li>
+                                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Audiología Clínica</li>
+                                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Rinología</li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6">
+                                    <ul class="list-unstyled">
+                                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Otología</li>
+                                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Laringología</li>
+                                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Cirugía Pediátrica</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <p>Mi compromiso es brindar atención médica de excelencia, utilizando tecnología de vanguardia y un enfoque humanizado para cada paciente. Cada consulta es personalizada según las necesidades específicas de cada persona.</p>
+                        
+                        <a href="#contacto" class="btn btn-cta">
+                            <i class="fas fa-calendar-alt me-2"></i>
+                            Agendar Consulta
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicios" class="section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Nuestros Servicios</h2>
+                <p>Atención integral en otorrinolaringología con tecnología de última generación</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                        <i class="fas fa-user-md service-icon"></i>
+                        <h4>Consulta Especializada</h4>
+                        <p>Evaluación completa y personalizada de cada paciente con historia clínica detallada y examen físico especializado.</p>
+                        <ul class="mt-3">
+                            <li>Historia clínica completa</li>
+                            <li>Examen físico especializado</li>
+                            <li>Diagnóstico preciso</li>
+                            <li>Plan de tratamiento personalizado</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                        <i class="fas fa-child service-icon"></i>
+                        <h4>Otorrinolaringología Pediátrica</h4>
+                        <p>Atención especializada para niños desde recién nacidos hasta adolescentes con enfoque diferenciado y cuidado especial.</p>
+                        <ul class="mt-3">
+                            <li>Consultas pediátricas</li>
+                            <li>Tratamiento de otitis infantil</li>
+                            <li>Evaluación de adenoides</li>
+                            <li>Seguimiento del desarrollo auditivo</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                        <i class="fas fa-ambulance service-icon"></i>
+                        <h4>Urgencias ORL</h4>
+                        <p>Atención inmediata para emergencias otorrinolaringológicas las 24 horas con equipo especializado siempre disponible.</p>
+                        <ul class="mt-3">
+                            <li>Epistaxis severa</li>
+                            <li>Cuerpos extraños</li>
+                            <li>Traumatismos nasales</li>
+                            <li>Crisis de vértigo</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="section contact-section">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Contacto y Ubicación</h2>
+                <p>Programe su cita y conozca nuestra ubicación en el centro médico más moderno de Arequipa</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="contact-info" data-aos="fade-right" data-aos-duration="1000">
+                        <h4 class="mb-4">Información de Contacto</h4>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h5>Teléfono</h5>
+                                <p class="mb-0">(054) 123-4567</p>
+                                <p class="mb-0">WhatsApp: +51 987 654 321</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h5>Email</h5>
+                                <p class="mb-0">consultas@dramariaelena.pe</p>
+                                <p class="mb-0">citas@dramariaelena.pe</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h5>Dirección</h5>
+                                <p class="mb-0">Av. Bolognesi 123, Oficina 205</p>
+                                <p class="mb-0">Cercado, Arequipa 04001</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h5>Horarios de Atención</h5>
+                                <p class="mb-1"><strong>Lunes a Viernes:</strong> 9:00 AM - 7:00 PM</p>
+                                <p class="mb-1"><strong>Sábados:</strong> 9:00 AM - 2:00 PM</p>
+                                <p class="mb-0"><strong>Emergencias:</strong> 24 horas</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-4">
+                            <h5 class="mb-3">Síguenos en Redes Sociales</h5>
+                            <div class="social-links">
+                                <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                                <a href="#" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                                <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="contact-form" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                        <h4 class="mb-4">Solicitar Cita</h4>
+                        <form id="contactForm">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="mb-3">
+                                        <input type="text" class="form-control" placeholder="Nombre completo" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="mb-3">
+                                        <input type="email" class="form-control" placeholder="Email" required>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="mb-3">
+                                        <input type="tel" class="form-control" placeholder="Teléfono" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="mb-3">
+                                        <select class="form-control" required>
+                                            <option value="">Tipo de consulta</option>
+                                            <option value="primera-vez">Primera vez</option>
+                                            <option value="control">Control</option>
+                                            <option value="urgencia">Urgencia</option>
+                                            <option value="cirugia">Cirugía</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <select class="form-control" required>
+                                    <option value="">Especialidad</option>
+                                    <option value="audiologia">Audiología</option>
+                                    <option value="rinologia">Rinología</option>
+                                    <option value="otologia">Otología</option>
+                                    <option value="laringologia">Laringología</option>
+                                    <option value="pediatrica">Pediátrica</option>
+                                </select>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <textarea class="form-control" rows="4" placeholder="Describe brevemente tus síntomas o motivo de consulta"></textarea>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <input type="date" class="form-control" required>
+                            </div>
+                            
+                            <div class="mb-3 form-check">
+                                <input type="checkbox" class="form-check-input" id="privacyCheck" required>
+                                <label class="form-check-label" for="privacyCheck">
+                                    Acepto los términos y condiciones y la política de privacidad
+                                </label>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-cta w-100">
+                                <i class="fas fa-calendar-check me-2"></i>
+                                Enviar Solicitud de Cita
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5>Dra. María Elena Rodríguez</h5>
+                    <p>Especialista en Otorrinolaringología con más de 15 años de experiencia brindando atención de calidad en Arequipa.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Servicios</h5>
+                    <ul class="footer-links">
+                        <li><a href="#procedimientos">Audiometría</a></li>
+                        <li><a href="#procedimientos">Endoscopía</a></li>
+                        <li><a href="#cirugias">Cirugías</a></li>
+                        <li><a href="#patologias">Tratamientos</a></li>
+                        <li><a href="#contacto">Urgencias</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Especialidades</h5>
+                    <ul class="footer-links">
+                        <li><a href="#patologias">Sinusitis</a></li>
+                        <li><a href="#patologias">Hipoacusia</a></li>
+                        <li><a href="#patologias">Vértigo</a></li>
+                        <li><a href="#patologias">Rinitis</a></li>
+                        <li><a href="#patologias">Otitis</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <h5>Contacto</h5>
+                    <div class="mb-2">
+                        <i class="fas fa-map-marker-alt me-2"></i>
+                        Av. Bolognesi 123, Oficina 205<br>
+                        <span class="ms-4">Cercado, Arequipa 04001</span>
+                    </div>
+                    <div class="mb-2">
+                        <i class="fas fa-phone me-2"></i>
+                        (054) 123-4567
+                    </div>
+                    <div class="mb-2">
+                        <i class="fas fa-whatsapp me-2"></i>
+                        +51 987 654 321
+                    </div>
+                    <div class="mb-2">
+                        <i class="fas fa-envelope me-2"></i>
+                        consultas@dramariaelena.pe
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="my-4" style="border-color: #4a5568;">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 Dra. María Elena Rodríguez - Otorrinolaringóloga. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0">Diseñado con <i class="fas fa-heart text-danger"></i> para brindar mejor atención</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/51987654321" target="_blank" class="whatsapp-btn">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            easing: 'ease-in-out',
+            once: true,
+            mirror: false
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Counter animation
+        function animateCounters() {
+            const counters = document.querySelectorAll('.counter');
+            const speed = 200;
+
+            counters.forEach(counter => {
+                const updateCount = () => {
+                    const target = +counter.getAttribute('data-count');
+                    const count = +counter.innerText;
+                    const inc = target / speed;
+
+                    if (count < target) {
+                        counter.innerText = Math.ceil(count + inc);
+                        setTimeout(updateCount, 1);
+                    } else {
+                        counter.innerText = target;
+                    }
+                };
+                updateCount();
+            });
+        }
+
+        // Intersection Observer for counter animation
+        const statsSection = document.querySelector('.stats-section');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounters();
+                    observer.unobserve(entry.target);
+                }
+            });
+        });
+
+        if (statsSection) {
+            observer.observe(statsSection);
+        }
+
+        // Contact form handling
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Show loading state
+            const submitBtn = this.querySelector('button[type="submit"]');
+            const originalText = submitBtn.innerHTML;
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Enviando...';
+            submitBtn.disabled = true;
+            
+            // Simulate form submission
+            setTimeout(() => {
+                // Reset button
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+                
+                // Show success message
+                showNotification('¡Solicitud enviada correctamente! Nos contactaremos contigo pronto.', 'success');
+                
+                // Reset form
+                this.reset();
+            }, 2000);
+        });
+
+        // Notification system
+        function showNotification(message, type = 'success') {
+            const notification = document.createElement('div');
+            notification.className = `alert alert-${type === 'success' ? 'success' : 'danger'} position-fixed`;
+            notification.style.cssText = 'top: 20px; right: 20px; z-index: 9999; max-width: 300px;';
+            notification.innerHTML = `
+                <div class="d-flex align-items-center">
+                    <i class="fas fa-${type === 'success' ? 'check-circle' : 'exclamation-circle'} me-2"></i>
+                    ${message}
+                    <button type="button" class="btn-close ms-auto" onclick="this.parentElement.parentElement.remove()"></button>
+                </div>
+            `;
+            
+            document.body.appendChild(notification);
+            
+            // Auto remove after 5 seconds
+            setTimeout(() => {
+                if (notification.parentElement) {
+                    notification.remove();
+                }
+            }, 5000);
+        }
+
+        // Active navigation highlight
+        window.addEventListener('scroll', function() {
+            let current = '';
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Parallax effect for hero section
+        window.addEventListener('scroll', function() {
+            const scrolled = window.pageYOffset;
+            const parallaxElements = document.querySelectorAll('.floating-element');
+            
+            parallaxElements.forEach((element, index) => {
+                const speed = (index + 1) * 0.5;
+                element.style.transform = `translateY(${scrolled * speed}px)`;
+            });
+        });
+
+        // Mobile menu close on link click
+        document.querySelectorAll('.navbar-nav .nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                const navbarCollapse = document.querySelector('.navbar-collapse');
+                if (navbarCollapse.classList.contains('show')) {
+                    const bsCollapse = new bootstrap.Collapse(navbarCollapse);
+                    bsCollapse.hide();
+                }
+            });
+        });
+
+        // Lazy loading for images
+        if ('IntersectionObserver' in window) {
+            const imageObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        img.src = img.dataset.src;
+                        img.classList.remove('lazy');
+                        observer.unobserve(img);
+                    }
+                });
+            });
+
+            document.querySelectorAll('img[data-src]').forEach(img => {
+                imageObserver.observe(img);
+            });
+        }
+
+        // WhatsApp button animation
+        const whatsappBtn = document.querySelector('.whatsapp-btn');
+        if (whatsappBtn) {
+            setInterval(() => {
+                whatsappBtn.classList.add('pulse');
+                setTimeout(() => {
+                    whatsappBtn.classList.remove('pulse');
+                }, 1000);
+            }, 3000);
+        }
+
+        // Back to top button
+        const backToTop = document.createElement('button');
+        backToTop.innerHTML = '<i class="fas fa-chevron-up"></i>';
+        backToTop.className = 'back-to-top';
+        backToTop.style.cssText = `
+            position: fixed;
+            bottom: 80px;
+            right: 20px;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 1000;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(44, 82, 130, 0.3);
+        `;
+
+        document.body.appendChild(backToTop);
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTop.style.display = 'flex';
+            } else {
+                backToTop.style.display = 'none';
+            }
+        });
+
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+
+    <style>
+        /* WhatsApp Float Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+        }
+
+        .whatsapp-btn {
+            width: 60px;
+            height: 60px;
+            background: #25d366;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            text-decoration: none;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+            transition: all 0.3s ease;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .whatsapp-btn:hover {
+            background: #128c7e;
+            color: white;
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
+        }
+
+        .whatsapp-btn.pulse {
+            animation: pulse 0.6s ease-in-out;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        /* Navigation active state */
+        .navbar-nav .nav-link.active {
+            color: var(--accent-color) !important;
+            font-weight: 600;
+        }
+
+        /* Loading animation */
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .fa-spinner {
+            animation: spin 1s linear infinite;
+        }
+
+        /* Back to top button hover effect */
+        .back-to-top:hover {
+            background: var(--secondary-color) !important;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(44, 82, 130, 0.4);
+        }
+
+        /* Enhanced card hover effects */
+        .service-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 25px 60px rgba(0,0,0,0.15);
+        }
+
+        .procedure-card:hover, .pathology-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.12);
+        }
+
+        /* Improved form styling */
+        .form-control:focus {
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(44, 82, 130, 0.1);
+            transform: translateY(-2px);
+        }
+
+        /* Enhanced dropdown styling */
+        .dropdown-item:hover {
+            background: linear-gradient(45deg, var(--light-blue), rgba(129, 199, 132, 0.1));
+            color: var(--primary-color);
+            transform: translateX(8px);
+        }
+
+        /* Notification styling */
+        .alert {
+            border-radius: 10px;
+            border: none;
+            font-weight: 500;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .alert-success {
+            background: linear-gradient(45deg, #d4edda, #c3e6cb);
+            color: #155724;
+        }
+
+        /* Mobile optimizations */
+        @media (max-width: 768px) {
+            .whatsapp-btn {
+                width: 50px;
+                height: 50px;
+                font-size: 1.2rem;
+            }
+            
+            .back-to-top {
+                width: 45px !important;
+                height: 45px !important;
+                bottom: 90px !important;
+            }
+            
+            .service-card, .procedure-card, .pathology-card {
+                margin-bottom: 20px;
+                padding: 25px 20px;
+            }
+            
+            .contact-info, .contact-form {
+                padding: 30px 20px;
+            }
+        }
+
+        /* Print styles */
+        @media print {
+            .navbar, .whatsapp-float, .back-to-top {
+                display: none !important;
+            }
+            
+            .section {
+                padding: 40px 0 !important;
+            }
+            
+            .hero {
+                min-height: auto !important;
+                padding: 40px 0 !important;
+            }
+        }
+    </style>
+</body>
+</html>
